@@ -1,0 +1,49 @@
+<html>
+    <title> школа тренировок </title>
+    <body>
+        <header style=";background-color:black;"> <a style="color:white;font-size:20px" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI5ca7tA5NlRwcp9-o0HiIFeqVxbU7DSP5cqtVx_hXqQ&s=10">обычный кубик</a>  </header>
+        <main>
+            <h1 style="text-align:center;font-size:50px"> школа умелые ручки </h1>
+            <h2 style="text-align:center;font-size:30px"> умение делать все то что ты не умеешь </h2>
+
+            <p style="font-size:20px">приглашаем всех в школу <i><b>"умелые ручки"</b></i> тут ты сможешь научиться делать то что у тебя некогда не получалось <i><b> бокс, борьба или йога </b></i> если заинтересовало то всех ждем.</p>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu9mXh1GES58GmOoNf0Xql28bpP0DN4dWzmZ8kp4rsGw&s=10;cen;">
+            <table style="border:1px solid green;font-size:50px">
+>
+        <tr>
+            <td rowspan="4" style="background-color:black;color:white;font-size:35px">занятие</td>
+                        
+            <td style="background-color:black;color:white;font-size:35px">борьба</td>
+            <td style="background-color:black;color:white;font-size:35px">17:00-19:35</td>
+            <td style="background-color:black;color:white;font-size:40px"></td>
+        </tr>  
+        <tr style="border:1px solid deeppink;">      
+                        
+            <td style="background-color:black;color:white;font-size:35px">бокс</td>
+            <td style="background-color:black;color:white;font-size:35px">15:00-17:00</td>
+        </tr>
+        <tr>
+            <td style="background-color:black;color:white;font-size:35px">йога</td>
+             <td style="background-color:black;color:white;font-size:35px">14:00-15:00</td>
+        </tr>
+        
+             </table>
+           <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI5ca7tA5NlRwcp9-o0HiIFeqVxbU7DSP5cqtVx_hXqQ&s=10">
+          
+        </main>
+        <p>если вас заинтересовало то вводите свой номер телефона почту и имя как вас будут называть</p>
+        <footer style="background-color:grey">7971 Quiet Pl, Mesquite, NV 89034
+            +766877532899 <form>
+        <p><label>введите имя<input type="text"></label></p>
+        <p><label>введите номер<input type="tel"></label></p>
+         <p><label>введите почту<input type="email"></label></p> 
+         <input type="submit"value="отправить заявку">
+         <p><label><input type="checkbox">согласен с <i><b>политикой</b></i></label></p>
+         
+    
+        
+        </form>
+        
+    </footer>
+    </body>
+</html>
